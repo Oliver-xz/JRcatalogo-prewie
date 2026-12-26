@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Accesorios Junior's | Catálogo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- BARRA SUPERIOR -->
+  <header>
+    <a href="#" class="brand">
+      <img src="img/logo.png" alt="Logo JR" class="brand-logo" onerror="this.style.display='none'" />
+      <span class="brand-text">Accesorios <span>Junior's</span></span>
+    </a>
+
+    <div class="controls">
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Buscar por nombre, clave o carro..." />
+        <span class="search-icon">🔍</span>
+      </div>
+      <select id="filterSelect" class="filter-select" aria-label="Filtros">
+        <option value="todos">Filtros: Todas</option>
+        <option value="Universal">Marca: Universal</option>
+        <option value="Volkswagen">Marca: Volkswagen</option>
+        <option value="Chevrolet">Marca: Chevrolet</option>
+      </select>
+    </div>
+  </header>
+
+  <!-- CATÁLOGO -->
+  <main>
+    <div class="section-title">Catálogo de prueba — Perillas y pomos de velocidades</div>
+    <div class="grid" id="catalogGrid"></div>
+  </main>
+
+  <!-- VISTA DE DETALLE (MODAL) -->
+  <div class="modal-backdrop" id="modalBackdrop">
+    <div class="modal">
+      <button class="modal-close" id="closeModal" title="Cerrar">&times;</button>
+      <div class="modal-img-wrap">
+        <img id="mImg" src="" alt="Producto" />
+      </div>
+      <div class="modal-info">
+        <h2 class="modal-title" id="mNombre"></h2>
+
+        <div class="info-row">
+          <span class="info-label">Clave:</span>
+          <strong id="mClave"></strong>
+        </div>
+        <div class="info-row">
+          <span class="info-label">Categoría:</span>
+          <span id="mCategoria"></span>
+        </div>
+        <div class="info-row">
+          <span class="info-label">Marca:</span>
+          <span id="mMarca"></span>
+        </div>
+        <div class="info-row">
+          <span class="info-label">Modelo compatible:</span>
+          <span id="mModelo"></span>
+        </div>
+
+        <div class="prices-box">
+          <div class="price-item">
+            <span>Precio Menudeo</span>
+            <strong id="mMenudeo"></strong>
+          </div>
+          <div class="price-item">
+            <span>Precio Mayoreo</span>
+            <strong id="mMayoreo"></strong>
+          </div>
+        </div>
+        <p class="price-note">* Precios aproximados de referencia. Sujetos a cambio.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
